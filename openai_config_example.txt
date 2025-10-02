@@ -1,0 +1,16 @@
+# Configuration OpenAI
+# Ajoutez ces variables à votre fichier .env
+
+# OpenAI API Key
+OPENAI_API_KEY=your_openai_api_key_here
+
+# OpenAI Configuration
+OPENAI_MODEL=gpt-4o-mini
+OPENAI_EMBEDDING_MODEL=text-embedding-3-small
+OPENAI_MAX_TOKENS=4000
+OPENAI_TEMPERATURE=0.1
+
+# Vector Store Configuration
+VECTOR_STORE_BATCH_SIZE=100
+VECTOR_STORE_CHUNK_SIZE=1000
+VECTOR_STORE_CHUNK_OVERLAP=200

@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "https://myrador-static-files-prod.s3.eu-west-3.amazonaws.com/static/css/main.aa83a4d2.css",
+    "main.js": "https://myrador-static-files-prod.s3.eu-west-3.amazonaws.com/static/js/main.7a53bd5a.js",
+    "index.html": "https://myrador-static-files-prod.s3.eu-west-3.amazonaws.com/index.html",
+    "main.aa83a4d2.css.map": "https://myrador-static-files-prod.s3.eu-west-3.amazonaws.com/static/css/main.aa83a4d2.css.map",
+    "main.7a53bd5a.js.map": "https://myrador-static-files-prod.s3.eu-west-3.amazonaws.com/static/js/main.7a53bd5a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.aa83a4d2.css",
+    "static/js/main.7a53bd5a.js"
+  ]
+}
